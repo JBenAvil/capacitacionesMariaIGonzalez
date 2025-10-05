@@ -1,0 +1,107 @@
+{
+    "quienesSomos": {
+        "titulo": "¿QUIÉNES SOMOS? - ICAPREM",
+        "descripcion": "En ICAPREM (Instituto de Capacitación en Prevención de Riesgos y Respuesta a Emergencias E.I.R.L.) somos una institución dedicada a la formación de trabajadores, empresas y comunidades, con el propósito de proteger la vida, fortalecer la cultura preventiva y preparar a las personas para enfrentar emergencias de manera segura y eficaz. Nacimos con la convicción de que la capacitación es la herramienta más poderosa para transformar entornos laborales y sociales, aportando conocimientos prácticos y competencias reales que permiten reducir riesgos, aumentar la seguridad y fomentar la productividad. Contamos con un equipo de relatores e instructores altamente especializados, con experiencia en terreno y en ámbitos normativos, técnicos y pedagógicos. En ICAPREM, creemos que la seguridad y la preparación no son un gasto, sino una inversión en el futuro, ofreciendo soluciones de capacitación flexibles: presenciales, semipresenciales y on line.",
+        "mision": "Entregar capacitación de calidad en prevención de riesgos y respuesta a emergencias, fortaleciendo las capacidades individuales y colectivas de trabajadores, brigadas, empresas, instituciones públicas y comunidades, mediante programas de formación prácticos, adaptados a la realidad local y con un enfoque humano y preventivo. Buscamos ser un puente entre el conocimiento técnico y la práctica aplicada en terreno.",
+        "vision": "Consolidarnos como un instituto líder en la formación de competencias en seguridad y emergencias en Chile, reconocido por su excelencia técnica, innovación pedagógica, compromiso social y aporte al desarrollo de comunidades más resilientes, seguras y preparadas ante los desafíos del mundo laboral y los riesgos naturales y tecnológicos.",
+        "imagen": "static/logoIcaprem.png"
+    },
+    "cursos": [
+        {
+            "id": 1,
+            "titulo": "Área Prevención de Riesgos",
+            "descripcion": "Cursos orientados a la gestión, liderazgo y control de riesgos para un entorno laboral seguro y saludable.",
+            "imagen": "static/",
+            "temario": [
+                "D.S. N°44 Gestión en Prevención de Riesgos y Salud Ocupacional.",
+                "Orientación en Prevención de Riesgos – CPHS.",
+                "Liderazgo y Cultura Preventiva.",
+                "Higiene Industrial y Control Agentes Ambientales.",
+                "Ergonomía y Trastornos Musculoesqueléticos."
+            ]
+        },
+        {
+            "id": 2,
+            "titulo": "Área Salud",
+            "descripcion": "Capacitaciones esenciales en primeros auxilios y respuesta médica inicial para salvar vidas.",
+            "imagen": "static/salud.jpg",
+            "temario": [
+                "Reanimación Cardiopulmonar y Manejo DEA.",
+                "Primeros Auxilios Adulto - Pediátrico.",
+                "Primeros Auxilios en Zonas Agrestes - WFA.",
+                "Control de Hemorragias y Stop The Bleed."
+            ]
+        },
+        {
+            "id": 3,
+            "titulo": "Área Brigada Emergencias",
+            "descripcion": "Formación especializada para equipos de primera respuesta en emergencias industriales y rescate.",
+            "imagen": "static/brigadas_emergencias.jpg",
+            "temario": [
+                "Formación Brigadas Industriales.",
+                "Sistema Comando de Incidentes – SCI OFDA.",
+                "Soporte Vital Prehospitalario en Trauma.",
+                "Rescate con Cuerdas.",
+                "Rescate Espacios Confinados.",
+                "Control Emergencias GLP.",
+                "Control de Incendios Industriales."
+            ]
+        },
+        {
+            "id": 4,
+            "titulo": "Área Materiales Peligrosos (NFPA 470)",
+            "descripcion": "Entrenamiento técnico para la respuesta segura y efectiva a incidentes con materiales peligrosos.",
+            "imagen": "static/materiales_peligrosos.jpg",
+            "temario": [
+                "DS N°43 Almacenamiento Sustancias Peligrosas.",
+                "Respuesta Emergencias Materiales Peligrosos – Nivel Advertencia.",
+                "Respuesta Emergencias Materiales Peligrosos – Nivel Operaciones.",
+                "Respuesta Emergencias Materiales Peligrosos – Nivel Técnico.",
+                "Respuesta Emergencias Gas Cloro.",
+                "Respuesta Emergencias Amoniaco.",
+                "Respuesta Emergencias Ácido Sulfhídrico."
+            ]
+        },
+        {
+            "id": 5,
+            "titulo": "Área Incendios Forestales (NWCG)",
+            "descripcion": "Programas de capacitación para la prevención y combate de incendios en entornos forestales.",
+            "imagen": "static/incendios_forestales.jpg",
+            "temario": [
+                "Introducción al Comportamiento del Fuego S-190.",
+                "Combatiente de Incendios Forestales S-130.",
+                "Jefe de Brigada S-200.",
+                "Intermedio Comportamiento del Fuego S-290.",
+                "Motobombas portátiles y Uso de agua S-211."
+            ]
+        },
+        {
+            "id": 6,
+            "titulo": "Área Conducción",
+            "descripcion": "Cursos enfocados en técnicas de manejo defensivo y seguro para distintos tipos de vehículos.",
+            "imagen": "static/conduccion.jpg",
+            "temario": [
+                "Conducción Defensiva Vehículos Livianos.",
+                "Conducción Defensiva Motocicletas.",
+                "Conducción Defensiva Vehículos de Pasajeros.",
+                "Conducción Segura Vehículos 4x4.",
+                "Conducción Segura Ambulancias.",
+                "Conducción Segura Camiones Mixer."
+            ]
+        },
+        {
+            "id": 7,
+            "titulo": "Área Riesgos Críticos",
+            "descripcion": "Entrenamiento especializado para la identificación y control de riesgos de alto potencial en el trabajo.",
+            "imagen": "static/riesgo_critico.jpg",
+            "temario": [
+                "Riesgos Eléctricos.",
+                "Trabajos en Espacios Confinados.",
+                "Trabajo Seguro en Altura.",
+                "Trabajo Seguro en Postaciones.",
+                "Trabajo Seguro Telecomunicaciones.",
+                "Inspección de E.P.P."
+            ]
+        }
+    ]
+}
