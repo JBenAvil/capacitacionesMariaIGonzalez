@@ -11,7 +11,7 @@
             "id": 1,
             "titulo": "Área Prevención de Riesgos",
             "descripcion": "Cursos orientados a la gestión, liderazgo y control de riesgos para un entorno laboral seguro y saludable.",
-            "imagen": "static/",
+            "imagen": "static/prevencion_riesgos.jpg",
             "temario": [
                 "D.S. N°44 Gestión en Prevención de Riesgos y Salud Ocupacional.",
                 "Orientación en Prevención de Riesgos – CPHS.",
@@ -36,7 +36,7 @@
             "id": 3,
             "titulo": "Área Brigada Emergencias",
             "descripcion": "Formación especializada para equipos de primera respuesta en emergencias industriales y rescate.",
-            "imagen": "static/brigadas_emergencias.jpg",
+            "imagen": "static/incendios_forestales.jpg",
             "temario": [
                 "Formación Brigadas Industriales.",
                 "Sistema Comando de Incidentes – SCI OFDA.",
@@ -66,7 +66,7 @@
             "id": 5,
             "titulo": "Área Incendios Forestales (NWCG)",
             "descripcion": "Programas de capacitación para la prevención y combate de incendios en entornos forestales.",
-            "imagen": "static/incendios_forestales.jpg",
+            "imagen": "static/brigadas_emergencias.jpg",
             "temario": [
                 "Introducción al Comportamiento del Fuego S-190.",
                 "Combatiente de Incendios Forestales S-130.",
