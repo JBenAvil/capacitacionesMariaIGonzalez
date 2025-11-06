@@ -102,6 +102,38 @@
                 "Trabajo Seguro Telecomunicaciones.",
                 "Inspección de E.P.P."
             ]
+        },
+         {
+            "id": 8,
+            "titulo": "Área NFPA",
+            "descripcion": "La NFPA (National Fire Protection Association), define estándares internacionales de seguridad que sirven de referencia para bomberos, industrias, constructoras y organismos de emergencia en todo el mundo.",
+            "imagen": "static/nfpa.jpg",
+            "temario": [
+                "NFPA 10 : Extintores Portátiles.",
+                "NFPA 13 : Sistemas de Rociadores Automáticos.",
+                "NFPA 20 : Bombas Contra Incendios.",
+                "NFPA 25 : Inspección. Prueba y Mantenimiento Sistemas de Agua.",
+                "NFPA 72 : Sistemas de Detección y Alarma de Incendios.",
+                "NFPA 1020 : Calificaciones Profesionales para Instructores y Oficiales de los Servicios de Emergencia.",
+                "NFPA 1043 : Entrenamiento con Fuego Vivo.",
+                "NFPA 1521 : Oficial de Seguridad en Incidentes.",
+                "NFPA 70E : Seguridad Eléctrica en Lugares de Trabajo."
+            ]
+        },
+         {
+            "id": 9,
+            "titulo": "Área Respuesta a Emergencias y Rescate",
+            "descripcion": "Área se centra en fortalecer las capacidades de respuesta y organización ante emergencias y desastres, tanto en la comunidad como en instituciones de primera respuesta (bomberos, ONG, brigadas, municipalidades, etc.).",
+            "imagen": "static/rescate.jpg",
+            "temario": [
+                "Curso CERT (Community Emergency Response Team).",
+                "Rescate Vehicular Liviano.",
+                "Rescate Vehicular Pesado.",
+                "Rescate Zonas Agrestes.",
+                "Rescate Ríos y Aguas Superficiales.",
+                "Rescate Estructuras Colapsadas.",
+                "Rescate Minero."
+            ]
         }
     ]
 }
